@@ -216,10 +216,10 @@ npm run build
 - [Database schema reference](docs/schema.sql)
 - [Dataset information](data/README.md)
 
-## Contributors
+## Developers
 
-- AbdulSalam Al-Omari
-- Muhannad — project development collaborator
+- Abdulsalam Saeed Alamri | [GitHub](GITHUB_URL) | [LinkedIn]([LINKEDIN_URL](https://www.linkedin.com/in/abdulsalam-alamri10)
+- Muhannad Fayez Alamri | [GitHub](GITHUB_URL) | [LinkedIn](LINKEDIN_URL)
 
 ## Data and licensing
 
