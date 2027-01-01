@@ -1,0 +1,38 @@
+# Local Python environment and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Local frontend dependencies and output
+node_modules/
+dist/
+.vite/
+
+# Environment credentials
+.env
+.env.*
+!.env.example
+
+# Private runtime data
+instance/
+logs/
+backups/
+*.db
+*.db-*
+*.sqlite*
+catboost_info/
+
+# Keep dataset and generated artifacts local until redistribution rights are verified
+data/*
+!data/README.md
+model/*
+!model/README.md
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
