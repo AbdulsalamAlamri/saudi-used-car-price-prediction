@@ -218,7 +218,7 @@ npm run build
 
 ## Developers
 
-- Abdulsalam Saeed Alamri | [GitHub]([[GITHUB_URL](https://github.com/AbdulsalamAlamri)] | [LinkedIn]([LINKEDIN_URL](https://www.linkedin.com/in/abdulsalam-alamri10))
+- Abdulsalam Saeed Alamri | [GitHub](https://github.com/AbdulsalamAlamri) | [LinkedIn](https://www.linkedin.com/in/abdulsalam-alamri10)
 - Muhannad Fayez Alamri | [GitHub](GITHUB_URL) | [LinkedIn](LINKEDIN_URL)
 
 ## Data and licensing
